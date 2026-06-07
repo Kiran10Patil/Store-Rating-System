@@ -32,7 +32,6 @@ A modern full-stack web application that allows users to discover stores, submit
  ⚡ Getting Started
 
  Backend
-```bash
 cd backend
 npm install
 npm run dev
